@@ -20,6 +20,13 @@
       "service": "xhblogs"
     }
   ],
+  // R2 图床存储桶（需先在 Cloudflare 创建同名 bucket，再部署）
+  "r2_buckets": [
+    {
+      "binding": "PICBED_BUCKET",
+      "bucket_name": "xhblogs-images"
+    }
+  ],
   // 自定义域名：需要先在 Cloudflare 添加 paperbox.ren 并切换 NS 为 Active 后再部署
   "routes": [
     { "pattern": "paperbox.ren", "custom_domain": true },
