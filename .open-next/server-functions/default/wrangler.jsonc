@@ -1,0 +1,31 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "main": ".open-next/worker.js",
+  "name": "xhblogs",
+  "compatibility_date": "2025-05-05",
+  "compatibility_flags": [
+    // 启用 Node.js API（OpenNext 必需）
+    "nodejs_compat",
+    // 允许应用内 fetch 访问公网 URL
+    "global_fetch_strictly_public"
+  ],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "services": [
+    {
+      "binding": "WORKER_SELF_REFERENCE",
+      // 必须与上面的 "name" 保持一致
+      "service": "xhblogs"
+    }
+  ],
+  // 自定义域名：需要先在 Cloudflare 添加 paperbox.ren 并切换 NS 为 Active 后再部署
+  "routes": [
+    { "pattern": "paperbox.ren", "custom_domain": true },
+    { "pattern": "www.paperbox.ren", "custom_domain": true }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}
