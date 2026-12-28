@@ -2,8 +2,8 @@
 
 export const siteConfig = {
   // 1. 网站标题与博主信息
-  title: "PaperBox の 宝藏之地",
-  faviconUrl: "https://bu.dusays.com/2026/03/24/69c1e38ac1846.jpg",
+  title: "PaperBox の 小基地",
+  faviconUrl: "https://paperbox.ren/i/img/2026/12/84a40fb4-2597-455e-8342-d3e0173ef64b.png",
   authorName: "PaperBox",
   bio: "一个普通本科的普通人。",
 
@@ -12,10 +12,10 @@ export const siteConfig = {
   // 👇 【新增】导航栏中间的那个后缀/分隔符（默认是 の）
   navSuffix: "の",
 
-  navAfter: "宝藏之地",
+  navAfter: "小基地",
 
   // 2. 头像设置 (支持网络链接，或将图片放入 public 文件夹后使用 "/me.jpg")
-  avatarUrl: "https://bu.dusays.com/2026/03/24/69c1e38ac1846.jpg",
+  avatarUrl: "https://paperbox.ren/i/img/2026/12/84a40fb4-2597-455e-8342-d3e0173ef64b.png",
 
   // 3. 网站背景设置 (二选一)
   // 如果想用纯图片背景，请在下面 bgImage 写路径，并将 useGradient 设为 false
@@ -70,6 +70,6 @@ export const siteConfig = {
     maxOutputTokens: 150,
     temperature: 0.85,
   },
-  friendLinkApplyFormat: "名称：PaperBoxの宝藏之地\n简介：今天我也要学习吗\n链接：https://paperbox.ren\n头像：https://bu.dusays.com/2026/03/24/69c1e38ac1846.jpg",
+  friendLinkApplyFormat: "名称：PaperBoxの小基地\n简介：今天我也要学习吗\n链接：https://paperbox.ren\n头像：https://paperbox.ren/i/img/2026/12/84a40fb4-2597-455e-8342-d3e0173ef64b.png",
   enableLevelSystem: true,
 };
