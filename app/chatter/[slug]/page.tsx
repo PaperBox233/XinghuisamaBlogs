@@ -17,6 +17,9 @@ import SidebarLyric from '../../../components/SidebarLyric';
 import BackButton from '../../../components/BackButton';
 import Comments from '../../../components/Comments';
 
+// Cloudflare Workers 运行时没有可读的文件系统：只允许构建期预渲染的杂谈 slug，未知 slug 直接 404
+export const dynamicParams = false;
+
 export async function generateStaticParams() {
   const chattersDirectory = path.join(process.cwd(), 'chatters');
   if (!fs.existsSync(chattersDirectory)) return [];

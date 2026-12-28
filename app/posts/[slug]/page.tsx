@@ -17,6 +17,9 @@ import BackButton from '../../../components/BackButton';
 import Comments from '../../../components/Comments';
 import SidebarLyric from '../../../components/SidebarLyric';
 
+// Cloudflare Workers 运行时没有可读的文件系统：只允许构建期预渲染的文章 slug，未知 slug 直接 404
+export const dynamicParams = false;
+
 export async function generateStaticParams() {
   const postsDirectory = path.join(process.cwd(), 'posts');
   if (!fs.existsSync(postsDirectory)) return [];
